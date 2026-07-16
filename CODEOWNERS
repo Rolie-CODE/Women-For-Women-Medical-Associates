@@ -1,0 +1,18 @@
+# CODEOWNERS
+# Requires review from listed owners before merging changes to these paths.
+# Replace @your-team-lead / @backend-lead / @frontend-lead with actual
+# GitHub usernames or a team handle (e.g. @concave-developers/leads).
+# This file must live at the repo root, docs/, or .github/ for GitHub to read it.
+
+# Build & CI — protect against silent changes to how the project is built/tested
+/Makefile                          @Joseph Amuasi
+/.github/workflows/                @Joseph Amuasi
+
+# Dependency files — protect against unreviewed dependency changes
+/backend/requirements.txt          @Joseph Amuasi
+/backend/requirements-dev.txt      @Joseph Amuasi
+/frontend/package.json             @Wendy
+/frontend/package-lock.json        @Wendy
+
+# Architecture documentation
+/docs/architecture/                @Joseph Amuasi
