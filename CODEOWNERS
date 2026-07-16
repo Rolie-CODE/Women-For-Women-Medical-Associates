@@ -5,14 +5,14 @@
 # This file must live at the repo root, docs/, or .github/ for GitHub to read it.
 
 # Build & CI — protect against silent changes to how the project is built/tested
-/Makefile                          @Joseph Amuasi
-/.github/workflows/                @Joseph Amuasi
+/Makefile                          @josephamuasi001
+/.github/workflows/                @josephamuasi001
 
 # Dependency files — protect against unreviewed dependency changes
-/backend/requirements.txt          @Joseph Amuasi
-/backend/requirements-dev.txt      @Joseph Amuasi
-/frontend/package.json             @Wendy
-/frontend/package-lock.json        @Wendy
+/backend/requirements.txt          @Rolie-CODE
+/backend/requirements-dev.txt      @Rolie-CODE
+/frontend/package.json             @josephamuasi001
+/frontend/package-lock.json        @josephamuasi001
 
 # Architecture documentation
-/docs/architecture/                @Joseph Amuasi
+/docs/architecture/                @josephamuasi001
